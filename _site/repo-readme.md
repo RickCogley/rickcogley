@@ -1,7 +1,7 @@
 [![日本語](https://img.shields.io/badge/日本語-README-blue?style=flat-square)](README.ja.md) [![PGP Public Key](https://img.shields.io/badge/PGP-Public_Key-orange?style=flat-square&logo=monkey%20tie)](https://cogley.jp/pgp) [![Proven.lol Lightweight Proof](https://img.shields.io/badge/Proven.lol-Lightweight_Proof-green?style=flat-square&logo=cachet)](https://proven.lol/6265e6)
 
 **Last Updated:**&nbsp; March 23rd, 2026 at 4:52:49 PM GMT+9
-**Today is:**&nbsp; Monday, November 30, 2026
+**Today is:**&nbsp; Tuesday, December 1, 2026
 
 ### Hi there 👋
 
@@ -29,7 +29,7 @@ Building web applications in TypeScript with [SvelteKit](https://svelte.dev) + [
 - [periodic.esolia.co.jp](https://periodic.esolia.co.jp) — DNS & email security monitoring. Drift detection for DMARC/SPF/DKIM and domain security (SvelteKit + Cloudflare Workers)
 - [courier.esolia.co.jp](https://courier.esolia.co.jp) — Secure file sharing with PIN protection and auto-expiry for sensitive communications (SvelteKit + Cloudflare Workers)
 
-> _"Instead of being fearful of failing a challenge, fear doing nothing."_ — Soichiro Honda
+> _"We often suffer more in imagination than in reality."_ — Seneca
 
 ### 😤 Currently: Swamped
 
@@ -39,11 +39,15 @@ _Packed schedule, minimal interruptions_
 
 ### GitHub Activity (last 30 days)
 
-**1474** commits &nbsp;|&nbsp; **609** this week &nbsp;|&nbsp; 🔥 **29**-day streak
+**1523** commits &nbsp;|&nbsp; **555** this week &nbsp;|&nbsp; 🔥 **29**-day streak
 
 **Languages:** TypeScript (16) · Shell (3) · SCSS (2) · HTML (1) · PowerShell (1)
 **Active repos (14):** `eSolia/esolia-2025` `eSolia/codex` `RickCogley/dotfiles` `eSolia/periodic` `eSolia/nexus` and 9 more
 ### What I'm Up To This Week
+
+**Themes:** `tech`
+
+**Activity:** 1 posts this week
 
 ### Currently Reading
 
@@ -51,11 +55,11 @@ _Packed schedule, minimal interruptions_
 
 ### Latest Posts
 
+- 💬 [Copilot app affects your PC performance If your PC has been feeling slow lately,...](https://cogley.jp) <sub>tech</sub>
 - 💬 [Why restarting your PC fixes many problems: A simple explanation Why do IT suppo...](https://cogley.jp) <sub>tech</sub>
 - 💬 [Critical PHP flaws: five questions to ask your web team today Two critical PHP v...](https://cogley.jp) <sub>tech</sub>
 - 💬 [Beyond File Explorer: Better File Managers for Windows File Explorer does the ba...](https://cogley.jp) <sub>tech</sub>
 - 💬 [Stay Focused While Working from Home! How to Create a Comfortable Digital Enviro...](https://cogley.jp) <sub>tech</sub>
-- 💬 [The Hidden Dangers of Email Attachments Explains the risks of ZIP bombs and macr...](https://cogley.jp) <sub>tech</sub>
 
 ### Content Stats
 
