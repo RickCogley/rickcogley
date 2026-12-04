@@ -1,7 +1,7 @@
 [![日本語](https://img.shields.io/badge/日本語-README-blue?style=flat-square)](README.ja.md) [![PGP Public Key](https://img.shields.io/badge/PGP-Public_Key-orange?style=flat-square&logo=monkey%20tie)](https://cogley.jp/pgp) [![Proven.lol Lightweight Proof](https://img.shields.io/badge/Proven.lol-Lightweight_Proof-green?style=flat-square&logo=cachet)](https://proven.lol/6265e6)
 
 **Last Updated:**&nbsp; March 23rd, 2026 at 4:52:49 PM GMT+9
-**Today is:**&nbsp; Friday, December 4, 2026
+**Today is:**&nbsp; Saturday, December 5, 2026
 
 ### Hi there 👋
 
@@ -29,7 +29,7 @@ Building web applications in TypeScript with [SvelteKit](https://svelte.dev) + [
 - [periodic.esolia.co.jp](https://periodic.esolia.co.jp) — DNS & email security monitoring. Drift detection for DMARC/SPF/DKIM and domain security (SvelteKit + Cloudflare Workers)
 - [courier.esolia.co.jp](https://courier.esolia.co.jp) — Secure file sharing with PIN protection and auto-expiry for sensitive communications (SvelteKit + Cloudflare Workers)
 
-> _"I do not at all believe in human freedom in the philosophical sense. Everybody acts not only under external compulsion but also in accordance with inner necessity."_ — Albert Einstein
+> _"How slow men are in matters when they believe they have time and how swift they are when necessity drives them to it."_ — Niccolò Machiavelli
 
 ### 😤 Currently: Swamped
 
@@ -39,10 +39,10 @@ _Packed schedule, minimal interruptions_
 
 ### GitHub Activity (last 30 days)
 
-**1528** commits &nbsp;|&nbsp; **498** this week &nbsp;|&nbsp; 🔥 **29**-day streak
+**1467** commits &nbsp;|&nbsp; **489** this week &nbsp;|&nbsp; 🔥 **29**-day streak
 
 **Languages:** TypeScript (16) · Shell (3) · SCSS (2) · HTML (1) · PowerShell (1)
-**Active repos (14):** `eSolia/esolia-2025` `eSolia/codex` `eSolia/nexus` `RickCogley/dotfiles` `eSolia/periodic` and 9 more
+**Active repos (14):** `eSolia/esolia-2025` `eSolia/codex` `RickCogley/dotfiles` `eSolia/nexus` `eSolia/periodic` and 9 more
 ### What I'm Up To This Week
 
 **Themes:** `tech`
@@ -122,7 +122,7 @@ flowchart TD
 | Item | Value |
 | --- | --- |
 | Repo Total Files | 0 |
-| Repo Size in KB | 5225 |
+| Repo Size in KB | 5224 |
 | Lume Version | v3.2.4 |
 | Deno Version | 2.9.8 (linux x86_64) |
 | V8 Version | 15.0.245.2-rusty |
