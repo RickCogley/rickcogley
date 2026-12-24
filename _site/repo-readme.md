@@ -1,7 +1,7 @@
 [![日本語](https://img.shields.io/badge/日本語-README-blue?style=flat-square)](README.ja.md) [![PGP Public Key](https://img.shields.io/badge/PGP-Public_Key-orange?style=flat-square&logo=monkey%20tie)](https://cogley.jp/pgp) [![Proven.lol Lightweight Proof](https://img.shields.io/badge/Proven.lol-Lightweight_Proof-green?style=flat-square&logo=cachet)](https://proven.lol/6265e6)
 
 **Last Updated:**&nbsp; March 23rd, 2026 at 4:52:49 PM GMT+9
-**Today is:**&nbsp; Thursday, December 24, 2026
+**Today is:**&nbsp; Friday, December 25, 2026
 
 ### Hi there 👋
 
@@ -29,7 +29,7 @@ Building web applications in TypeScript with [SvelteKit](https://svelte.dev) + [
 - [periodic.esolia.co.jp](https://periodic.esolia.co.jp) — DNS & email security monitoring. Drift detection for DMARC/SPF/DKIM and domain security (SvelteKit + Cloudflare Workers)
 - [courier.esolia.co.jp](https://courier.esolia.co.jp) — Secure file sharing with PIN protection and auto-expiry for sensitive communications (SvelteKit + Cloudflare Workers)
 
-> _"We must adjust to changing times and still hold to unchanging principles."_ — US President Jimmy Carter
+> _"I have a foreboding of an America in my children's or grandchildren's time — when the United States is a service and information economy; when nearly all the manufacturing industries have slipped away to other countries; when awesome technological powers are in the hands of a very few, and no one representing the public interest can even grasp the issues; when the people have lost the ability to set their own agendas or knowledgeably question those in authority; when, clutching our crystals and nervously consulting our horoscopes, our critical faculties in decline, unable to distinguish between what feels good and what's true, we slide, almost without noticing, back into superstition and darkness..."_ — Carl Sagan, "The Demon-Haunted World"
 
 ### 😤 Currently: Swamped
 
@@ -39,11 +39,15 @@ _Packed schedule, minimal interruptions_
 
 ### GitHub Activity (last 30 days)
 
-**1368** commits &nbsp;|&nbsp; **747** this week &nbsp;|&nbsp; 🔥 **29**-day streak
+**1319** commits &nbsp;|&nbsp; **669** this week &nbsp;|&nbsp; 🔥 **29**-day streak
 
-**Languages:** TypeScript (15) · Shell (3) · SCSS (2) · HTML (1) · PowerShell (1)
-**Active repos (12):** `eSolia/esolia-2025` `eSolia/codex` `eSolia/blog.esolia.pro` `eSolia/nexus` `RickCogley/dotfiles` and 7 more
+**Languages:** TypeScript (13) · Shell (3) · SCSS (2) · HTML (1) · PowerShell (1)
+**Active repos (10):** `eSolia/esolia-2025` `eSolia/codex` `eSolia/blog.esolia.pro` `eSolia/nexus` `RickCogley/dotfiles` and 5 more
 ### What I'm Up To This Week
+
+**Themes:** `tech`
+
+**Activity:** 1 posts this week
 
 ### Currently Reading
 
@@ -51,11 +55,11 @@ _Packed schedule, minimal interruptions_
 
 ### Latest Posts
 
+- 💬 [What should I do when the file saving popup takes up the entire screen?...](https://cogley.jp) <sub>tech</sub>
 - 💬 [Copilot app affects your PC performance If your PC has been feeling slow lately,...](https://cogley.jp) <sub>tech</sub>
 - 💬 [Why restarting your PC fixes many problems: A simple explanation Why do IT suppo...](https://cogley.jp) <sub>tech</sub>
 - 💬 [Critical PHP flaws: five questions to ask your web team today Two critical PHP v...](https://cogley.jp) <sub>tech</sub>
 - 💬 [Beyond File Explorer: Better File Managers for Windows File Explorer does the ba...](https://cogley.jp) <sub>tech</sub>
-- 💬 [Stay Focused While Working from Home! How to Create a Comfortable Digital Enviro...](https://cogley.jp) <sub>tech</sub>
 
 ### Content Stats
 
@@ -118,7 +122,7 @@ flowchart TD
 | Item | Value |
 | --- | --- |
 | Repo Total Files | 0 |
-| Repo Size in KB | 5247 |
+| Repo Size in KB | 5248 |
 | Lume Version | v3.2.4 |
 | Deno Version | 2.9.10 (linux x86_64) |
 | V8 Version | 15.8.62.23-rusty |
