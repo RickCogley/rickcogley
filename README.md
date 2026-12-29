@@ -1,8 +1,8 @@
 [![日本語](https://img.shields.io/badge/日本語-README-blue?style=flat-square)](README.ja.md) [![PGP Public Key](https://img.shields.io/badge/PGP-Public_Key-orange?style=flat-square&logo=monkey%20tie)](https://cogley.jp/pgp) [![Proven.lol Lightweight Proof](https://img.shields.io/badge/Proven.lol-Lightweight_Proof-green?style=flat-square&logo=cachet)](https://proven.lol/6265e6)
 
 **Last Updated:**&nbsp; March 23rd, 2026 at 4:52:49 PM GMT+9
-**Today is:**&nbsp; Monday, December 28, 2026
-
+**Today is:**&nbsp; Tuesday, December 29, 2026
+**It's a holiday in Japan:**&nbsp; Year End Holiday / 年末休み
 ### Hi there 👋
 
 Bilingual IT consultant in Japan since 1987. Based in Yokohama, working in Tokyo.
@@ -29,7 +29,7 @@ Building web applications in TypeScript with [SvelteKit](https://svelte.dev) + [
 - [periodic.esolia.co.jp](https://periodic.esolia.co.jp) — DNS & email security monitoring. Drift detection for DMARC/SPF/DKIM and domain security (SvelteKit + Cloudflare Workers)
 - [courier.esolia.co.jp](https://courier.esolia.co.jp) — Secure file sharing with PIN protection and auto-expiry for sensitive communications (SvelteKit + Cloudflare Workers)
 
-> _"We often suffer more in imagination than in reality."_ — Seneca
+> _"What are you afraid of losing, when nothing in the world actually belongs to you?"_ — Marcus Aurelius
 
 ### 😤 Currently: Swamped
 
@@ -39,7 +39,7 @@ _Packed schedule, minimal interruptions_
 
 ### GitHub Activity (last 30 days)
 
-**1314** commits &nbsp;|&nbsp; **613** this week &nbsp;|&nbsp; 🔥 **29**-day streak
+**1225** commits &nbsp;|&nbsp; **345** this week &nbsp;|&nbsp; 🔥 **0**-day streak
 
 **Languages:** TypeScript (13) · Shell (3) · SCSS (2) · HTML (1) · PowerShell (1)
 **Active repos (10):** `eSolia/esolia-2025` `eSolia/codex` `eSolia/blog.esolia.pro` `eSolia/nexus` `RickCogley/dotfiles` and 5 more
